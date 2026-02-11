@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3007:3007"
+    volumes:
+      - .:/app
+      - /app/node_modules
+      - /app/.next
+    environment:
+      - PORT=3007
+      - WATCHPACK_POLLING=true
